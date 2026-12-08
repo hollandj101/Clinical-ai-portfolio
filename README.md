@@ -13,7 +13,15 @@ built, and deployed, plus my portfolio site.
 ---
 
 ## Projects
+### SOMA × KINE | Camera-based movement research
 
+I built a browser-based research prototype for exploring how camera-derived pose drives a 3D anatomical avatar. The original Studio brings together live camera tracking, anatomy, gait review, and research tools. Joint-angle accuracy and physical iPad performance are still being evaluated.
+
+[Open the public SOMA iPad Studio](https://soma-kine-ipad-studio.outstandingkelp.chatgpt.site)
+
+### SPECTER | Defensive monitoring and hardware validation
+
+I built SPECTER to investigate system activity and preserve evidence for review. In a hardware test, I programmed a Raspberry Pi Pico 2 W to output a 1 Hz signal and measured it with a USB logic analyzer. The five-second capture recorded five complete pulses at an average of 0.99986 Hz. This was one baseline run; it shows what the setup measured, without claiming calibration or live iPad monitoring.
 ### KINE-AI — clinical decision support
 A web app with an embedded AI assistant delivering evidence-grounded guidance
 across 11 clinical roles and 15 functional modules (physical and occupational
